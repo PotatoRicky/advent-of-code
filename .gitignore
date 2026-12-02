@@ -1,0 +1,40 @@
+# Advent of Code puzzle inputs
+input.txt
+example.txt
+
+# Compiled executables
+*.exe
+*.out
+*.app
+solution
+
+# Compiled object files
+*.o
+*.obj
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Debug files
+*.pdb
+*.ilk
+*.dSYM/
+
+# Build directories
+build/
+bin/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables and credentials
+.env
+.env.*
+.session
