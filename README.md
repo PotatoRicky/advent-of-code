@@ -153,6 +153,7 @@ make run2
 | Day | Part 1 | Part 2 | Solutions |
 |---|---|---|---|
 | 01 | ⭐ | ⭐ | [Day 01](2026/day01) |
+| 02 | ⭐ | ⭐ | [Day 02](2026/day02) |
 
 ⭐ Completed · ⬜ Incomplete
 
