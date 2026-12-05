@@ -155,6 +155,7 @@ make run2
 | 01 | ⭐ | ⭐ | [Day 01](2026/day01) |
 | 02 | ⭐ | ⭐ | [Day 02](2026/day02) |
 | 03 | ⭐ | ⭐ | [Day 03](2026/day03) |
+| 04 | ⭐ | ⭐ | [Day 04](2026/day04) |
 
 ⭐ Completed · ⬜ Incomplete
 
