@@ -161,6 +161,7 @@ make run2
 | 07 | ⭐ | ⬜ | [Day 07](2026/day07) |
 | 08 | ⭐ | ⭐ | [Day 08](2026/day08) |
 | 09 | ⭐ | ⬜ | [Day 09](2026/day09) |
+| 09 | ⭐ | ⬜ | [Day 10](2026/day10) |
 
 ⭐ Completed · ⬜ Incomplete
 
